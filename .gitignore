@@ -1,4 +1,22 @@
-venv/
+
+# Python cache
 __pycache__/
+*.py[codz]
 *.pyc
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Database
 students.db
+
+# Environment variables
+.env
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# VS Code
+.vscode/
